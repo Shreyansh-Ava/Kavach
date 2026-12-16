@@ -4,8 +4,8 @@
 
 **Check before you pay.** Kavach takes everything one caller or sender gave you (the SMS, the call, the QR and the payment request), puts it in one case, and gives one clear answer in Hindi and English.
 
-- **Live app:** https://upi-scam-shield.vercel.app
-- **Live dashboard:** https://upi-scam-shield.vercel.app/dashboard
+- **Live app:** https://kavach-shield.vercel.app
+- **Live dashboard:** https://kavach-shield.vercel.app/dashboard
 - **Presentation:** [Kavach.pdf](presentation/Kavach.pdf)
 - **Problem statement:** PS-3, UPI Scam Shield (FinTech)
 
