@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+/* Fonts are in the repo so Hindi looks right offline. */
+/* Sign: painted Hindi letters from Indian trucks. English and numbers stay plain, so an amount is never misread. */
+@font-face { font-family: "Sign"; font-weight: 400 700; font-display: swap; src: url("./components/fonts/yatra-one-devanagari-400-normal.woff2") format("woff2"); unicode-range: U+0900-097F, U+200C-200D, U+25CC, U+A8E0-A8FF; }
+@font-face { font-family: "Sign"; font-weight: 400 700; font-display: swap; src: url("./components/fonts/mukta-latin-700-normal.woff2") format("woff2"); unicode-range: U+0000-00FF, U+2000-200B, U+200E-206F, U+2212; }
+@font-face { font-family: "Sign"; font-weight: 400 700; font-display: swap; src: url("./components/fonts/mukta-rupee-700.woff2") format("woff2"); unicode-range: U+20B9; }
+@font-face { font-family: "Mukta"; font-weight: 500; font-display: swap; src: url("./components/fonts/mukta-devanagari-500-normal.woff2") format("woff2"); unicode-range: U+0900-097F, U+200C-200D, U+20B9, U+25CC, U+A8E0-A8FF; }
+@font-face { font-family: "Mukta"; font-weight: 500; font-display: swap; src: url("./components/fonts/mukta-latin-500-normal.woff2") format("woff2"); unicode-range: U+0000-00FF, U+2000-200B, U+200E-206F, U+2212; }
+
+/* Colours come from Indian truck art and marigold garlands. */
+@theme {
+  --font-sign: "Sign", "Noto Sans Devanagari", sans-serif;
+  --font-body: "Mukta", "Noto Sans Devanagari", sans-serif;
+  --color-stop: #b80f24;
+  --color-caution: #ffc53d;
+  --color-board: #0b4a8f;
+  --color-road: #4b0f2e;
+  --color-kerb: #ffe7ab;
+  --color-paper: #fff4d6;
+  --color-rani: #c2255c;
+  --color-petal: #e8590c;
+  --color-petal-in: #f59f00;
+}
+
+body {
+  font-family: var(--font-body);
+  font-weight: 500;
+  font-synthesis: none;
+  color: var(--color-road);
+  background: var(--color-paper);
+}
+
+textarea, input { background: #fff; }
+
+:focus-visible { outline: 4px solid var(--color-board); outline-offset: 3px; }
+
+/* The one moving thing in the app: money leaving the account. */
+@keyframes leave { from { transform: translateX(-10px); } to { transform: translateX(8px); } }
+.money-leaves { animation: leave 0.9s ease-in-out 3 alternate; }
+@media (prefers-reduced-motion: reduce) { .money-leaves { animation: none; } }
